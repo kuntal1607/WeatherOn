@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> WeatherOn - weather system</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="default-theme">
+    <div class="card-container">
+        <div class="search-box">
+            <input type="text" id="city_input" placeholder="Enter city" autocomplete="off">
+            <button id="search_btn">Search</button> 
+        </div>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+        </div>
+
+        <div id="error-message" class="error-container hidden">
+             <p id="error-text"></p>
+        </div>
+        
+        <div id="weather-info" class="weather-content">
+            <h2 id="city_name">Loading...</h2>
+            <img id="weather-icon" src="" alt="weather-icon">
+            <h1 id="temperature">--°C</h1>
+            <p id="details">Fetching weather data...</p>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span class="label">Humidity</span>
+                    <span id="humidity" class="value">--%</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Wind Speed</span>
+                    <span id="wind-speed" class="value">-- m/s</span>
+                </div>    
+            </div>
+
+            <div class="forecast-section">
+                <h3>5-Day Forecast</h3>
+                <div id="forecast-grid" class="forecast-grid"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script> 
+</body>
+</html>
